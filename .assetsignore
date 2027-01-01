@@ -1,0 +1,7 @@
+# Upload only what the site serves
+/*
+!/index.html
+!/css
+!/js
+!/images
+.DS_Store

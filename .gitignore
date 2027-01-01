@@ -6,3 +6,4 @@ images/*.png
 images/*.jpg
 *.log
 .vercel
+.wrangler/
