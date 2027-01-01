@@ -11,7 +11,7 @@ Ultima Online interactive map viewer with vendor locations, POIs, and isometric 
 - **Region Switching** - All / Britannia / T2A (Lost Lands)
 - **295 NPC Vendors** - Extracted from ServUO spawn data (Blacksmith, Banker, Tailor, Mage, Healer, etc.)
 - **Player Vendors** - Add/edit/delete custom vendor locations, stored in localStorage
-- **POI Markers** - Cities (18), Dungeons (19), Moongates (9), Shrines (9), Points of Interest (11)
+- **POI Markers** - Cities (18), Dungeons (16), Moongates (9), Shrines (9), Points of Interest (10)
 - **Layer Controls** - Toggle each category on/off
 - **Search** - Find locations by name, fly to coordinates
 - **Isometric View** - 45-degree rotation matching UO in-game perspective

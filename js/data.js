@@ -137,13 +137,10 @@ const POI_DATA = {
       { name: 'Ice Dungeon', x: 1999, y: 81, desc: 'Frozen dungeon with ice elementals and frost trolls.' },
       { name: 'Orc Cave', x: 1017, y: 1430, desc: 'Caverns infested with orc clans.' },
       { name: 'Solen Hive', x: 2607, y: 763, desc: 'Underground hive of the Solen ant creatures.' },
-      { name: 'Painted Caves', x: 5765, y: 2622, desc: 'Lost Lands cave system with ancient paintings.' },
+      { name: 'Painted Caves', x: 1716, y: 2993, desc: 'Cave system with ancient paintings.' },
       { name: 'Terathan Keep', x: 5451, y: 3143, desc: 'Spider-like Terathan fortress in the Lost Lands.' },
       { name: 'Blighted Grove', x: 587, y: 1641, desc: 'Corrupted forest with twisted creatures.' },
-      { name: 'Prism of Light', x: 3785, y: 1090, desc: 'Crystal dungeon with light-based creatures.' },
-      { name: 'Twisted Weald', x: 2170, y: 1240, desc: 'Dark forest haunted by fey creatures.' },
-      { name: 'Ankh Dungeon', x: 710, y: 1362, desc: 'Ancient dungeon near the Ankh.' },
-      { name: 'Wisp Dungeon', x: 652, y: 1298, desc: 'Dungeon inhabited by mysterious wisps.' }
+      { name: 'Prism of Light', x: 3785, y: 1090, desc: 'Crystal dungeon with light-based creatures.' }
     ],
     moongate: [
       { name: 'Britain Moongate', x: 1336, y: 1997, desc: 'Public moongate near Britain.' },
@@ -172,8 +169,8 @@ const POI_DATA = {
       { name: "Blackthorn's Castle", x: 1526, y: 1414, desc: 'Castle of Lord Blackthorn.' },
       { name: 'Empath Abbey', x: 639, y: 858, desc: 'Monastery near Yew, home to monks.' },
       { name: 'Lycaeum', x: 4456, y: 1150, desc: 'Great library and academy of magic on Moonglow.' },
-      { name: 'Hedge Maze', x: 810, y: 1610, desc: 'Mysterious hedge maze in the forests.' },
-      { name: 'Lighthouse', x: 4550, y: 1380, desc: 'Moonglow lighthouse on the coast.' },
+      { name: 'Hedge Maze', x: 1146, y: 2215, desc: 'Mysterious hedge maze in the forests.' },
+      { name: 'Britannia Royal Zoo', x: 4511, y: 1376, desc: 'Zoo south of Moonglow.' },
       { name: 'Graveyard (Britain)', x: 1380, y: 1490, desc: 'Britain city graveyard.' },
       { name: 'Cotton Field', x: 3600, y: 2600, desc: 'Cotton fields near Ocllo.' },
       { name: 'Mines (Minoc)', x: 2560, y: 540, desc: 'Minoc mining area.' },
@@ -188,26 +185,28 @@ POI_DATA.trammel = JSON.parse(JSON.stringify(POI_DATA.felucca));
 // Ilshenar POIs
 POI_DATA.ilshenar = {
   city: [
-    { name: 'Lakeshire', x: 1169, y: 998, desc: 'Peaceful lakeside settlement.' },
+    { name: 'Lakeshire', x: 1203, y: 1124, desc: 'Peaceful lakeside settlement.' },
     { name: 'Mistas', x: 819, y: 1067, desc: 'Small village in the forests.' },
-    { name: 'Montor', x: 1582, y: 1067, desc: 'Ancient city of virtue.' }
+    { name: 'Montor', x: 1643, y: 310, desc: 'Ancient city of virtue.' }
   ],
   dungeon: [
     { name: 'Exodus Dungeon', x: 852, y: 776, desc: 'Stronghold of the mechanical overlord Exodus.' },
-    { name: 'Ankh Dungeon (Ilshenar)', x: 475, y: 755, desc: 'Dungeon beneath the great Ankh.' },
+    { name: 'Ankh Dungeon (Ilshenar)', x: 576, y: 1150, desc: 'Dungeon beneath the great Ankh.' },
     { name: 'Sorcerer\'s Dungeon', x: 548, y: 455, desc: 'Dark sorcerer hideout.' },
-    { name: 'Ancient Citadel', x: 1545, y: 758, desc: 'Ruins of an ancient citadel.' },
+    { name: 'Ancient Citadel', x: 1516, y: 542, desc: 'Ruins of an ancient citadel.' },
     { name: 'Serpentine Passage', x: 811, y: 874, desc: 'Underground passage entered from the mountains.' },
+    { name: 'Twisted Weald', x: 1450, y: 1473, desc: 'Dark forest haunted by fey creatures.' },
+    { name: 'Wisp Dungeon', x: 651, y: 1302, desc: 'Dungeon inhabited by mysterious wisps.' },
     { name: 'Spectre Dungeon', x: 1363, y: 1034, desc: 'Haunted dungeon filled with specters.' }
   ],
   moongate: [],
   shrine: [
-    { name: 'Shrine of Valor (Ilshenar)', x: 496, y: 380, desc: 'Ilshenar Virtue Shrine.' },
-    { name: 'Shrine of Justice (Ilshenar)', x: 860, y: 600, desc: 'Ilshenar Virtue Shrine.' }
+    { name: 'Shrine of Valor (Ilshenar)', x: 527, y: 218, desc: 'Ilshenar Virtue Shrine.' },
+    { name: 'Shrine of Justice (Ilshenar)', x: 987, y: 1007, desc: 'Ilshenar Virtue Shrine.' }
   ],
   poi: [
-    { name: 'Gargoyle City', x: 820, y: 930, desc: 'City of the Gargoyle race.' },
-    { name: 'Ratman Fort', x: 1340, y: 460, desc: 'Fortified ratman encampment.' }
+    { name: 'Gargoyle City', x: 836, y: 641, desc: 'City of the Gargoyle race.' },
+    { name: 'Ratman Fort', x: 642, y: 820, desc: 'Fortified ratman encampment.' }
   ]
 };
 
@@ -218,7 +217,7 @@ POI_DATA.malas = {
     { name: 'Umbra', x: 2038, y: 1348, desc: 'City of Darkness. Home to necromancers.' }
   ],
   dungeon: [
-    { name: 'Doom', x: 2368, y: 1584, desc: 'The most challenging dungeon in Malas. Home to the Dark Father.' },
+    { name: 'Doom', x: 2367, y: 1268, desc: 'The most challenging dungeon in Malas. Home to the Dark Father.' },
     { name: 'Labyrinth', x: 1732, y: 975, desc: 'Minotaur labyrinth with ancient treasures.' },
     { name: 'Bedlam', x: 2067, y: 1371, desc: 'Necromancer research facility.' }
   ],
@@ -228,7 +227,7 @@ POI_DATA.malas = {
   ],
   shrine: [],
   poi: [
-    { name: 'Grimswind Ruins', x: 1060, y: 1160, desc: 'Ancient ruins in the Malas wasteland.' },
+    { name: 'Grimswind Ruins', x: 2192, y: 330, desc: 'Ancient ruins in the Malas wasteland.' },
     { name: 'Hanse\'s Hostel', x: 1063, y: 1435, desc: 'A rest stop in the Malas wilderness.' },
     { name: 'Northpoint', x: 1240, y: 340, desc: 'Northern settlement.' }
   ]
