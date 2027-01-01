@@ -132,7 +132,7 @@ const POI_DATA = {
       { name: 'Hythloth', x: 4721, y: 3822, desc: 'Dungeon of Injustice. Volcanic dungeon with daemons and balrons.' },
       { name: 'Shame', x: 511, y: 1565, desc: 'Dungeon of Shame. Earth and air elemental dungeon.' },
       { name: 'Wrong', x: 2043, y: 238, desc: 'Dungeon of Wrong. Prison dungeon with various monsters.' },
-      { name: 'Khaldun', x: 5571, y: 1320, desc: 'Ancient tomb in the Lost Lands. Home to powerful undead.' },
+      { name: 'Khaldun', x: 6009, y: 3775, desc: 'Ancient tomb in the Lost Lands. Home to powerful undead.' },
       { name: 'Fire Dungeon', x: 2923, y: 3409, desc: 'Volcanic dungeon with fire elementals and dragons.' },
       { name: 'Ice Dungeon', x: 1999, y: 81, desc: 'Frozen dungeon with ice elementals and frost trolls.' },
       { name: 'Orc Cave', x: 1017, y: 1430, desc: 'Caverns infested with orc clans.' },
@@ -172,7 +172,6 @@ const POI_DATA = {
       { name: "Blackthorn's Castle", x: 1526, y: 1414, desc: 'Castle of Lord Blackthorn.' },
       { name: 'Empath Abbey', x: 639, y: 858, desc: 'Monastery near Yew, home to monks.' },
       { name: 'Lycaeum', x: 4456, y: 1150, desc: 'Great library and academy of magic on Moonglow.' },
-      { name: 'Serpentine Passage', x: 2580, y: 3550, desc: 'Mountain passage near Serpent\'s Hold.' },
       { name: 'Hedge Maze', x: 810, y: 1610, desc: 'Mysterious hedge maze in the forests.' },
       { name: 'Lighthouse', x: 4550, y: 1380, desc: 'Moonglow lighthouse on the coast.' },
       { name: 'Graveyard (Britain)', x: 1380, y: 1490, desc: 'Britain city graveyard.' },
@@ -198,6 +197,7 @@ POI_DATA.ilshenar = {
     { name: 'Ankh Dungeon (Ilshenar)', x: 475, y: 755, desc: 'Dungeon beneath the great Ankh.' },
     { name: 'Sorcerer\'s Dungeon', x: 548, y: 455, desc: 'Dark sorcerer hideout.' },
     { name: 'Ancient Citadel', x: 1545, y: 758, desc: 'Ruins of an ancient citadel.' },
+    { name: 'Serpentine Passage', x: 811, y: 874, desc: 'Underground passage entered from the mountains.' },
     { name: 'Spectre Dungeon', x: 1363, y: 1034, desc: 'Haunted dungeon filled with specters.' }
   ],
   moongate: [],
@@ -229,7 +229,7 @@ POI_DATA.malas = {
   shrine: [],
   poi: [
     { name: 'Grimswind Ruins', x: 1060, y: 1160, desc: 'Ancient ruins in the Malas wasteland.' },
-    { name: 'Hanse\'s Hostel', x: 1645, y: 1140, desc: 'A rest stop in the Malas wilderness.' },
+    { name: 'Hanse\'s Hostel', x: 1063, y: 1435, desc: 'A rest stop in the Malas wilderness.' },
     { name: 'Northpoint', x: 1240, y: 340, desc: 'Northern settlement.' }
   ]
 };
@@ -249,7 +249,7 @@ POI_DATA.tokuno = {
   ],
   shrine: [],
   poi: [
-    { name: 'Bushido Dojo', x: 320, y: 1020, desc: 'Training grounds for samurai warriors.' },
+    { name: 'Bushido Dojo', x: 320, y: 408, desc: 'Training grounds for samurai warriors.' },
     { name: 'Hotspring', x: 363, y: 422, desc: 'Natural hot spring in northern Tokuno.' }
   ]
 };
