@@ -1,0 +1,9 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "uomap",
+  // hulryung's personal account
+  "account_id": "622e13db88664b73b0b4ae65912dcbde",
+  "compatibility_date": "2026-12-01",
+  // Static files only. .assetsignore limits the upload to the site itself.
+  "assets": { "directory": "." }
+}

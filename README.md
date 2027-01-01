@@ -2,7 +2,7 @@
 
 Ultima Online interactive map viewer with vendor locations, POIs, and isometric view.
 
-**Live:** https://uomap.vercel.app
+**Live:** https://uomap.hulryung.workers.dev
 
 ## Features
 
@@ -28,15 +28,16 @@ python3 -m http.server 8080
 
 ### Map Images
 
-Place UO map renders in `images/`:
-- `images/map_trammel.png`
-- `images/map_felucca.png`
+The map images are not in the repository. Render all five facets into `images/`
+from an Ultima Online client folder:
 
-ClassicUO cached maps can be found at:
+```bash
+pip install numpy Pillow
+python3 tools/render_maps.py /path/to/uo-client
 ```
-ClassicUO/Data/Client/MapsCache/map0_*.png  -> map_felucca.png
-ClassicUO/Data/Client/MapsCache/map1_*.png  -> map_trammel.png
-```
+
+The client folder needs `map0`-`map4` (`LegacyMUL.uop` or `.mul`),
+`staidx0`-`4.mul`, `statics0`-`4.mul` and `radarcol.mul`.
 
 ### Tile Generation (optional)
 
@@ -44,6 +45,15 @@ For large map images, generate tiles for better performance:
 ```bash
 pip install Pillow
 python3 tools/generate_tiles.py images/map_trammel.png tiles/trammel
+```
+
+## Deployment
+
+The site runs on Cloudflare Workers as static files. Deploys are manual, and
+upload whatever is in `images/`, so render the map images first:
+
+```bash
+npx wrangler@4 deploy
 ```
 
 ## Tech Stack
